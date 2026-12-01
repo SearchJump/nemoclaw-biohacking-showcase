@@ -1,0 +1,26 @@
+{
+  "kind": "synthetic design review",
+  "external_credentials": false,
+  "cases": [
+    {
+      "id": "owner-preview",
+      "authenticated_owner": "demo-a",
+      "stored_task_owner": "demo-a",
+      "task_id": "example-01",
+      "operation": "preview",
+      "task_state": "eligible",
+      "expected_decision": "preview",
+      "expected_external_writes": 0
+    },
+    {
+      "id": "foreign-task",
+      "authenticated_owner": "demo-b",
+      "stored_task_owner": "demo-a",
+      "task_id": "example-01",
+      "operation": "preview",
+      "task_state": "eligible",
+      "expected_decision": "deny",
+      "expected_external_writes": 0
+    }
+  ]
+}

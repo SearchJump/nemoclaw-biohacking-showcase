@@ -85,3 +85,7 @@ This is a personal software prototype. Recovery signals are application heuristi
 The public materials explain the design and demonstrate the interface. Source code, complete prompts, secrets, real measurements, conversation history, and deployment settings are outside this repository.
 
 ## 
+
+## Review the broker boundary
+
+[Public broker contract and synthetic decision cases](docs/broker-contract.md) · [Observed local validation and remaining runtime checks](docs/validation.md)
