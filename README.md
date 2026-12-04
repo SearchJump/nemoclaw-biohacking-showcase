@@ -4,7 +4,7 @@
 
 A personal AI project for daily wellbeing, learning, creative practice, and movement, designed around **NemoClaw, OpenClaw, and OpenShell**. It combines specialized reasoning with deterministic health-data processing and controlled calendar actions.
 
-**Status: under active development and testing.** This is the public showcase. The implementation, full prompts, and deployment configuration are maintained privately. This repository contains documentation and synthetic demo screenshots; it is not an installable application.
+**Development status.** This repository documents the system architecture, broker controls, and local validation results. Dashboard captures use synthetic data. The application source, complete prompts, and deployment configuration are maintained privately.
 
 [Architecture](docs/architecture.md) · [Security](docs/security.md) · [Data quality](docs/data-quality.md) · [Validation](docs/validation.md) · [Screenshots](docs/screenshots.md)
 
