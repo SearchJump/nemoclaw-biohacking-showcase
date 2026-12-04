@@ -1,12 +1,12 @@
-# NemoClaw Biohacking — demo screenshots
+# NemoClaw dashboard captures
 
-These are browser captures of the project's existing dashboard running locally with its bundled synthetic demonstration data. They can accompany the public `nemoclaw-biohacking-showcase` repository while the implementation remains private.
+The dashboard and Python broker ran locally with synthetic measurements and a calendar preview adapter for these captures.
 
 **Status: under active development and testing.** Every image is labelled **Synthetic demo · Local calendar preview**.
 
 ## What these captures demonstrate
 
-- The actual saved dashboard and Python broker running together locally.
+- The dashboard connected to the local Python broker.
 - A 32-day synthetic HRV and resting-heart-rate history, with calculations performed by the project's deterministic code.
 - Missing sleep and step measurements displayed as **Unknown**.
 - A non-diagnostic recovery alert and task planning within configured limits.
@@ -17,12 +17,6 @@ The demo did not call an LLM, connect a wearable, write to Google Calendar, or r
 
 Synthetic measurements and the demonstration clock are dated **2026-10-06**. No real health records, credentials, source code, full prompts, or database files are included in this pack. Small synthetic-demo labels were added only in the capture session; the underlying project files were not redesigned or changed.
 
-## Use on GitHub
-
-1. Extract this ZIP.
-2. Copy the `assets/screenshots/` folder into your public showcase repository.
-3. Add this `SCREENSHOTS.md` beside your showcase's `README.md`, or copy the image links and captions below into that README. Keep the synthetic-demo labels and context.
-4. Upload and commit those files. This pack does not need your private project's source code or Git history.
 
 ## Dashboard overview
 
